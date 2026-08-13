@@ -1,0 +1,29 @@
+<sui-overlay
+  show="{{show}}"
+  duration="200"
+  close-on-click="{{closeOnClickOverlay}}"
+  bind:close="onOverlayClose"
+>
+  <view class="sui-dialog__positioner">
+    <view
+      class="sui-dialog custom-class {{round ? 'sui-dialog--round' : ''}}"
+      style="{{customStyle}}"
+      catch:touchmove="noop"
+    >
+      <view wx:if="{{showClose}}" class="sui-dialog__close" catchtap="onClose">
+        <sui-icon name="close" size="32" color="var(--sui-color-text-placeholder)" />
+      </view>
+      <view wx:if="{{title}}" class="sui-dialog__title">{{title}}</view>
+      <view wx:if="{{content}}" class="sui-dialog__content">{{content}}</view>
+      <slot />
+      <view class="sui-dialog__footer {{cancelText ? 'sui-dialog__footer--split' : ''}}">
+        <view wx:if="{{cancelText}}" class="sui-dialog__btn sui-dialog__btn--cancel" hover-class="sui-dialog__btn--hover" bindtap="onCancel">
+          {{cancelText}}
+        </view>
+        <view class="sui-dialog__btn sui-dialog__btn--confirm sui-dialog__btn--{{confirmType}}" hover-class="sui-dialog__btn--hover" bindtap="onConfirm">
+          {{confirmText}}
+        </view>
+      </view>
+    </view>
+  </view>
+</sui-overlay>

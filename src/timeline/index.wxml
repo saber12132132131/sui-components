@@ -1,0 +1,21 @@
+<view class="sui-timeline custom-class {{reverse ? 'sui-timeline--reverse' : ''}}" style="{{customStyle}}">
+  <view
+    wx:for="{{items}}"
+    wx:key="index"
+    class="sui-timeline__item"
+    data-index="{{index}}"
+    bindtap="onClick"
+  >
+    <view class="sui-timeline__rail">
+      <view class="sui-timeline__node" style="{{item.color || color ? 'background:' + (item.color || color) + ';' : ''}}">
+        <sui-icon wx:if="{{item.icon}}" name="{{item.icon}}" size="24" color="#ffffff" />
+      </view>
+      <view wx:if="{{index < items.length - 1}}" class="sui-timeline__line" />
+    </view>
+    <view class="sui-timeline__content">
+      <text class="sui-timeline__title">{{item.title}}</text>
+      <text wx:if="{{item.time}}" class="sui-timeline__time">{{item.time}}</text>
+      <text wx:if="{{item.desc}}" class="sui-timeline__desc">{{item.desc}}</text>
+    </view>
+  </view>
+</view>

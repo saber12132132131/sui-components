@@ -1,0 +1,27 @@
+.sui-switch {
+  position: relative;
+  display: inline-block;
+  box-sizing: border-box;
+  border-radius: var(--sui-radius-round, 9999rpx);
+  background: var(--sui-color-border, #ebedf0);
+  transition: background var(--sui-duration-base, 300ms);
+  vertical-align: middle;
+}
+.sui-switch--on {
+  background: var(--sui-color-primary, #1677ff);
+}
+.sui-switch--disabled {
+  opacity: 0.5;
+}
+.sui-switch__dot {
+  position: absolute;
+  top: 4rpx;
+  left: 4rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 2rpx 6rpx rgba(0, 0, 0, 0.15);
+  transition: transform var(--sui-duration-base, 300ms);
+}

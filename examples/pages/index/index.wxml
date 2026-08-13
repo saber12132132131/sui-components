@@ -1,0 +1,21 @@
+<view class="demo-home">
+  <view class="demo-home__header">
+    <sui-icon name="star-filled" size="72" color="#1677ff" />
+    <text class="demo-home__title">sui-components</text>
+    <text class="demo-home__subtitle">原生微信小程序组件库 · 41 个组件</text>
+  </view>
+  <view
+    wx:for="{{groups}}"
+    wx:key="name"
+    class="demo-home__item"
+    hover-class="demo-home__item--hover"
+    data-url="{{item.url}}"
+    bindtap="onNavigate"
+  >
+    <view class="demo-home__item-body">
+      <text class="demo-home__item-name">{{item.name}}</text>
+      <text class="demo-home__item-desc">{{item.desc}}</text>
+    </view>
+    <sui-icon name="arrow-right" size="28" color="#c8c9cc" />
+  </view>
+</view>

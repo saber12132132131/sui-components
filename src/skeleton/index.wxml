@@ -1,0 +1,15 @@
+<view wx:if="{{loading}}" class="sui-skeleton custom-class" style="{{customStyle}}">
+  <view class="sui-skeleton__header" wx:if="{{avatar || title}}">
+    <view wx:if="{{avatar}}" class="sui-skeleton__avatar {{animated ? 'sui-skeleton--animated' : ''}}" style="{{skeletonColor ? 'background:' + skeletonColor : ''}}" />
+    <view wx:if="{{title}}" class="sui-skeleton__title {{animated ? 'sui-skeleton--animated' : ''}}" style="{{skeletonColor ? 'background:' + skeletonColor : ''}}" />
+  </view>
+  <view class="sui-skeleton__body">
+    <view
+      wx:for="{{rowList}}"
+      wx:key="index"
+      class="sui-skeleton__row {{animated ? 'sui-skeleton--animated' : ''}}"
+      style="width:{{item.width}};{{skeletonColor ? 'background:' + skeletonColor : ''}}"
+    />
+  </view>
+</view>
+<slot wx:else />

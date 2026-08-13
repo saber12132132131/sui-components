@@ -1,0 +1,3 @@
+<view class="sui-collapse custom-class" style="{{customStyle}}">
+  <slot />
+</view>

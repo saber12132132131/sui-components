@@ -1,0 +1,62 @@
+/**
+ * sui-components 设计令牌（design tokens）
+ *
+ * 用法：
+ *   在 app.wxss 顶部引入本文件获得默认主题：
+ *     @import "sui-components/styles/tokens.wxss";
+ *   覆盖主题：在 app.wxss 中 page 选择器里重新声明变量即可，例如：
+ *     page { --sui-color-primary: #07c160; }
+ *
+ * 组件内部始终使用 var(--sui-*, 兜底值)，不引入本文件也能工作。
+ */
+page {
+  /* ===== 品牌色 ===== */
+  --sui-color-primary: #1677ff;
+  --sui-color-primary-light: #e8f1ff;
+  --sui-color-primary-dark: #0e5fd8;
+  --sui-color-success: #07c160;
+  --sui-color-warning: #ff976a;
+  --sui-color-danger: #ee0a24;
+  --sui-color-info: #909399;
+
+  /* ===== 中性色 ===== */
+  --sui-color-text: #323233;
+  --sui-color-text-secondary: #969799;
+  --sui-color-text-placeholder: #c8c9cc;
+  --sui-color-border: #ebedf0;
+  --sui-color-bg: #f7f8fa;
+  --sui-color-bg-light: #ffffff;
+  --sui-color-bg-active: #e8e8e8;
+
+  /* ===== 圆角 ===== */
+  --sui-radius-sm: 4rpx;
+  --sui-radius-md: 8rpx;
+  --sui-radius-lg: 16rpx;
+  --sui-radius-round: 9999rpx;
+
+  /* ===== 间距 ===== */
+  --sui-space-xs: 8rpx;
+  --sui-space-sm: 16rpx;
+  --sui-space-md: 24rpx;
+  --sui-space-lg: 32rpx;
+  --sui-space-xl: 48rpx;
+
+  /* ===== 字号 ===== */
+  --sui-font-size-xs: 20rpx;
+  --sui-font-size-sm: 24rpx;
+  --sui-font-size-md: 28rpx;
+  --sui-font-size-lg: 32rpx;
+  --sui-font-size-xl: 40rpx;
+
+  /* ===== 阴影 ===== */
+  --sui-shadow-sm: 0 2rpx 8rpx rgba(0, 0, 0, 0.06);
+  --sui-shadow-md: 0 6rpx 24rpx rgba(0, 0, 0, 0.08);
+  --sui-shadow-lg: 0 12rpx 48rpx rgba(0, 0, 0, 0.12);
+
+  /* ===== 其他 ===== */
+  --sui-z-index-popup: 1000;
+  --sui-z-index-toast: 2000;
+  --sui-duration-base: 300ms;
+  --sui-font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue",
+    "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}

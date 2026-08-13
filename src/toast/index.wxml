@@ -1,0 +1,20 @@
+<view
+  wx:if="{{show}}"
+  class="sui-toast sui-toast--{{position}} custom-class"
+  style="{{customStyle}}"
+  catch:touchmove="noop"
+  bindtap="onTap"
+>
+  <view wx:if="{{mask}}" class="sui-toast__mask" />
+  <view class="sui-toast__content">
+    <view wx:if="{{type}}" class="sui-toast__icon">
+      <sui-icon
+        name="{{type === 'loading' ? 'loading' : type}}"
+        size="72"
+        color="{{color || '#ffffff'}}"
+        spin="{{type === 'loading'}}"
+      />
+    </view>
+    <text wx:if="{{message}}" class="sui-toast__message">{{message}}</text>
+  </view>
+</view>

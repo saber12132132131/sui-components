@@ -1,0 +1,6 @@
+.demo-home__header{display:flex;flex-direction:column;align-items:center;padding:80rpx 0 48rpx;background:#fff;}
+.demo-home__title{margin-top:16rpx;font-size:44rpx;font-weight:700;}
+.demo-home__item{display:flex;align-items:center;margin:24rpx;padding:32rpx 24rpx;background:#fff;border-radius:16rpx;}
+.demo-home__item-body{flex:1;}
+.demo-home__item-name{display:block;font-size:30rpx;font-weight:600;}
+.demo-home__item-desc{display:block;margin-top:8rpx;font-size:24rpx;color:#969799;}

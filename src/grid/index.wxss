@@ -1,0 +1,38 @@
+.sui-grid {
+  display: flex;
+  flex-wrap: wrap;
+  background: var(--sui-color-bg-light, #ffffff);
+}
+.sui-grid__item {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: var(--sui-space-lg, 32rpx) 0;
+}
+.sui-grid__item--square {
+  height: 220rpx;
+}
+.sui-grid__item--border::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 1rpx;
+  background: var(--sui-color-border, #ebedf0);
+  transform: scaleY(0.5);
+}
+.sui-grid__item--hover {
+  background: var(--sui-color-bg, #f7f8fa);
+}
+.sui-grid__icon {
+  display: inline-flex;
+  margin-bottom: var(--sui-space-xs, 8rpx);
+}
+.sui-grid__text {
+  font-size: var(--sui-font-size-xs, 20rpx);
+  color: var(--sui-color-text, #323233);
+}

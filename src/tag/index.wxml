@@ -1,0 +1,10 @@
+<view
+  class="sui-tag sui-tag--{{type}} sui-tag--{{size}} custom-class {{plain ? 'sui-tag--plain' : ''}} {{round ? 'sui-tag--round' : ''}}"
+  style="{{color ? 'background:' + color + ';border-color:' + color : ''}}{{customStyle}}"
+>
+  <slot wx:if="{{!text}}" />
+  <text wx:if="{{text}}">{{text}}</text>
+  <view wx:if="{{closable}}" class="sui-tag__close" catchtap="onClose">
+    <sui-icon name="close" size="20" color="{{plain || color ? color : '#ffffff'}}" />
+  </view>
+</view>

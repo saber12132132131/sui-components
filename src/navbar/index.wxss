@@ -1,0 +1,50 @@
+.sui-navbar__bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 0 var(--sui-space-md, 24rpx);
+  background: var(--sui-color-bg-light, #ffffff);
+}
+.sui-navbar__bar--fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+}
+.sui-navbar__bar--immersive {
+  padding-top: env(safe-area-inset-top);
+}
+.sui-navbar__left {
+  display: flex;
+  align-items: center;
+  min-width: 120rpx;
+}
+.sui-navbar__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64rpx;
+  height: 64rpx;
+  margin-right: var(--sui-space-xs, 8rpx);
+  border-radius: 50%;
+}
+.sui-navbar__btn--hover {
+  background: var(--sui-color-bg-active, #e8e8e8);
+}
+.sui-navbar__title {
+  flex: 1;
+  text-align: center;
+  font-size: var(--sui-font-size-lg, 32rpx);
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.sui-navbar__right {
+  min-width: 120rpx;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}

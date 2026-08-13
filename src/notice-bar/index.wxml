@@ -1,0 +1,19 @@
+<view
+  wx:if="{{visible}}"
+  class="sui-notice-bar sui-notice-bar--{{type}} custom-class"
+  style="{{background ? 'background:' + background : ''}}{{color ? 'color:' + color : ''}}{{customStyle}}"
+  bindtap="onClick"
+>
+  <view wx:if="{{icon}}" class="sui-notice-bar__icon">
+    <sui-icon name="{{icon}}" size="28" color="{{color || 'var(--sui-color-text-secondary)'}}" />
+  </view>
+  <view class="sui-notice-bar__content {{wrapable ? 'sui-notice-bar__content--wrap' : 'sui-notice-bar__content--scroll'}}">
+    <scroll-view wx:if="{{scrollable && !wrapable}}" scroll-x class="sui-notice-bar__scroll" enable-flex>
+      <view class="sui-notice-bar__scroll-inner">{{scrollText}}</view>
+    </scroll-view>
+    <text wx:else class="sui-notice-bar__text">{{text}}</text>
+  </view>
+  <view wx:if="{{closable}}" class="sui-notice-bar__close" catchtap="onClose">
+    <sui-icon name="close" size="28" color="{{color || 'var(--sui-color-text-secondary)'}}" />
+  </view>
+</view>

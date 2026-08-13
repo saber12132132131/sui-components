@@ -1,0 +1,8 @@
+<image
+  wx:if="{{iconSrc}}"
+  class="sui-icon custom-class {{spin || name === 'loading' ? 'sui-icon--spin' : ''}}"
+  style="{{sizeStyle}}{{customStyle}}"
+  src="{{iconSrc}}"
+  mode="aspectFit"
+/>
+<text wx:else class="sui-icon__fallback custom-class" style="{{sizeStyle}}">{{name}}</text>

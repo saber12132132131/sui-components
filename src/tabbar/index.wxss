@@ -1,0 +1,31 @@
+.sui-tabbar__bar {
+  display: flex;
+  background: var(--sui-color-bg-light, #ffffff);
+  box-shadow: 0 -2rpx 12rpx rgba(0, 0, 0, 0.04);
+}
+.sui-tabbar__bar--fixed {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 100;
+}
+.sui-tabbar__bar--safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.sui-tabbar__item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--sui-space-sm, 16rpx) 0 var(--sui-space-xs, 8rpx);
+  font-size: var(--sui-font-size-xs, 20rpx);
+}
+.sui-tabbar__icon {
+  display: inline-flex;
+  margin-bottom: 4rpx;
+}
+.sui-tabbar__text {
+  line-height: 1.2;
+}

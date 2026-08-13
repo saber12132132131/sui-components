@@ -1,0 +1,23 @@
+<view class="sui-tabs custom-class" style="{{customStyle}}">
+  <scroll-view
+    class="sui-tabs__nav nav-class {{sticky ? 'sui-tabs__nav--sticky' : ''}}"
+    scroll-x="{{scrollable}}"
+    scroll-left="{{scrollLeft}}"
+    style="{{sticky ? 'top:' + offsetTop + 'rpx;' : ''}}"
+    enable-flex
+    bindscroll="onScroll"
+  >
+    <view
+      wx:for="{{tabs}}"
+      wx:key="title"
+      class="sui-tabs__tab {{active === index ? 'sui-tabs__tab--active' : ''}} {{item.disabled ? 'sui-tabs__tab--disabled' : ''}} tab-class {{active === index ? 'tab-active-class' : ''}}"
+      style="{{active === index && color ? 'color:' + color + ';' : 'color:' + inactiveColor}}"
+      data-index="{{index}}"
+      bindtap="onTap"
+    >{{item.title}}</view>
+    <view wx:if="{{line}}" class="sui-tabs__line" style="{{lineStyle}};transition-duration:{{duration}}ms;" />
+  </scroll-view>
+  <view class="sui-tabs__content">
+    <slot />
+  </view>
+</view>

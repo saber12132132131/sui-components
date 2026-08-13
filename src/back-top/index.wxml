@@ -1,0 +1,9 @@
+<view
+  wx:if="{{show}}"
+  class="sui-back-top custom-class"
+  style="right:{{right}}rpx;bottom:{{bottom}}rpx;{{customStyle}}"
+  hover-class="sui-back-top--hover"
+  bindtap="onBackTop"
+>
+  <sui-icon name="{{icon}}" size="36" color="{{color || 'var(--sui-color-primary)'}}" />
+</view>

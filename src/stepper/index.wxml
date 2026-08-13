@@ -1,0 +1,23 @@
+<view class="sui-stepper custom-class" style="{{customStyle}}">
+  <view
+    class="sui-stepper__btn {{disabled || disableMinus || value <= min ? 'sui-stepper__btn--disabled' : ''}}"
+    catchtap="onMinus"
+  >
+    <sui-icon name="minus" size="28" color="{{disabled || disableMinus || value <= min ? '#c8c9cc' : color || 'var(--sui-color-primary)'}}" />
+  </view>
+  <input
+    class="sui-stepper__input"
+    type="number"
+    value="{{value}}"
+    disabled="{{disabled}}"
+    style="width:{{inputWidth}}rpx;{{color ? 'border-color:' + color : ''}}"
+    bindinput="onInput"
+    bindblur="onBlur"
+  />
+  <view
+    class="sui-stepper__btn {{disabled || disablePlus || value >= max ? 'sui-stepper__btn--disabled' : ''}}"
+    catchtap="onPlus"
+  >
+    <sui-icon name="add" size="28" color="{{disabled || disablePlus || value >= max ? '#c8c9cc' : color || 'var(--sui-color-primary)'}}" />
+  </view>
+</view>

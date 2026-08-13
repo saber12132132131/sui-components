@@ -1,0 +1,21 @@
+<switch
+  wx:if="{{native}}"
+  class="sui-switch__native custom-class"
+  checked="{{checked}}"
+  disabled="{{disabled}}"
+  color="{{color || 'var(--sui-color-primary)'}}"
+  bindchange="onNativeChange"
+/>
+<view
+  wx:else
+  class="sui-switch custom-class {{checked ? 'sui-switch--on' : ''}} {{disabled ? 'sui-switch--disabled' : ''}}"
+  style="width:{{size * 1.8}}rpx;height:{{size}}rpx;{{checked && color ? 'background:' + color : ''}}"
+  bindtap="onTap"
+>
+  <view
+    class="sui-switch__dot"
+    style="width:{{size - 8}}rpx;height:{{size - 8}}rpx;{{checked ? 'transform:translateX(' + (size * 0.8) + 'rpx);' : ''}}"
+  >
+    <sui-icon wx:if="{{loading}}" name="loading" size="{{size * 0.5}}" color="#ffffff" />
+  </view>
+</view>

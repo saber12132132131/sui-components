@@ -1,0 +1,40 @@
+<view
+  class="sui-search custom-class"
+  style="background:{{background || 'var(--sui-color-bg)'}};padding:{{padding}}rpx;{{customStyle}}"
+>
+  <view
+    class="sui-search__field field-class sui-search__field--{{shape}}"
+    bindtap="onTapField"
+  >
+    <view class="sui-search__icon">
+      <sui-icon name="search" size="32" color="var(--sui-color-text-secondary)" />
+    </view>
+    <input
+      class="sui-search__input"
+      value="{{value}}"
+      placeholder="{{placeholder}}"
+      placeholder-style="color:var(--sui-color-text-placeholder)"
+      disabled="{{disabled}}"
+      focus="{{focus}}"
+      maxlength="{{maxlength}}"
+      confirm-type="search"
+      bindinput="onInput"
+      bindchange="onChange"
+      bindfocus="onFocus"
+      bindblur="onBlur"
+      bindconfirm="onConfirm"
+    />
+    <view
+      wx:if="{{clearable && value && !disabled}}"
+      class="sui-search__clear"
+      catchtap="onClear"
+    >
+      <sui-icon name="close-circle" size="28" color="var(--sui-color-text-placeholder)" />
+    </view>
+  </view>
+  <view
+    wx:if="{{showAction}}"
+    class="sui-search__action"
+    bindtap="onAction"
+  >{{actionText}}</view>
+</view>

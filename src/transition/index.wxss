@@ -1,0 +1,87 @@
+.sui-transition {
+  transition-property: opacity, transform;
+}
+.sui-transition--active {
+  transition-timing-function: ease;
+}
+
+/* fade */
+.sui-transition--fade-enter {
+  opacity: 0;
+}
+.sui-transition--fade-enter.sui-transition--active,
+.sui-transition--fade-leave.sui-transition--active {
+  opacity: 1;
+}
+.sui-transition--fade-leave {
+  opacity: 1;
+}
+.sui-transition--fade-leave.sui-transition--active {
+  opacity: 0;
+}
+
+/* slide-up */
+.sui-transition--slide-up-enter {
+  transform: translateY(100%);
+}
+.sui-transition--slide-up-enter.sui-transition--active,
+.sui-transition--slide-up-leave.sui-transition--active {
+  transform: translateY(0);
+}
+.sui-transition--slide-up-leave {
+  transform: translateY(0);
+}
+.sui-transition--slide-up-leave.sui-transition--active {
+  transform: translateY(100%);
+}
+
+/* slide-down */
+.sui-transition--slide-down-enter {
+  transform: translateY(-100%);
+}
+.sui-transition--slide-down-enter.sui-transition--active,
+.sui-transition--slide-down-leave.sui-transition--active {
+  transform: translateY(0);
+}
+.sui-transition--slide-down-leave.sui-transition--active {
+  transform: translateY(-100%);
+}
+
+/* slide-left */
+.sui-transition--slide-left-enter {
+  transform: translateX(100%);
+}
+.sui-transition--slide-left-enter.sui-transition--active,
+.sui-transition--slide-left-leave.sui-transition--active {
+  transform: translateX(0);
+}
+.sui-transition--slide-left-leave.sui-transition--active {
+  transform: translateX(100%);
+}
+
+/* slide-right */
+.sui-transition--slide-right-enter {
+  transform: translateX(-100%);
+}
+.sui-transition--slide-right-enter.sui-transition--active,
+.sui-transition--slide-right-leave.sui-transition--active {
+  transform: translateX(0);
+}
+.sui-transition--slide-right-leave.sui-transition--active {
+  transform: translateX(-100%);
+}
+
+/* zoom */
+.sui-transition--zoom-enter {
+  opacity: 0;
+  transform: scale(0.8);
+}
+.sui-transition--zoom-enter.sui-transition--active,
+.sui-transition--zoom-leave.sui-transition--active {
+  opacity: 1;
+  transform: scale(1);
+}
+.sui-transition--zoom-leave.sui-transition--active {
+  opacity: 0;
+  transform: scale(0.8);
+}

@@ -1,0 +1,25 @@
+<view
+  class="sui-cell custom-class {{clickable || isLink ? 'sui-cell--clickable' : ''}} {{border ? 'sui-cell--border' : ''}} {{center ? 'sui-cell--center' : ''}}"
+  style="{{customStyle}}"
+  hover-class="{{clickable || isLink ? 'sui-cell--hover' : 'none'}}"
+  hover-stay-time="80"
+  bindtap="onClick"
+>
+  <view wx:if="{{icon}}" class="sui-cell__icon">
+    <sui-icon name="{{icon}}" size="36" color="{{iconColor || 'var(--sui-color-text-secondary)'}}" />
+  </view>
+  <view class="sui-cell__body">
+    <view class="sui-cell__title-wrap">
+      <text class="sui-cell__title title-class">{{title}}</text>
+      <text wx:if="{{label}}" class="sui-cell__label label-class">{{label}}</text>
+    </view>
+    <view class="sui-cell__value-wrap">
+      <text class="sui-cell__value value-class">{{value}}</text>
+      <slot name="value" />
+    </view>
+  </view>
+  <slot name="right-icon" />
+  <view wx:if="{{isLink}}" class="sui-cell__arrow sui-cell__arrow--{{arrowDirection}}">
+    <sui-icon name="arrow-{{arrowDirection}}" size="24" color="var(--sui-color-text-placeholder)" />
+  </view>
+</view>

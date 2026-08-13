@@ -1,0 +1,17 @@
+.sui-back-top {
+  position: fixed;
+  z-index: 90;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 88rpx;
+  height: 88rpx;
+  box-sizing: border-box;
+  border-radius: 50%;
+  background: var(--sui-color-bg-light, #ffffff);
+  box-shadow: var(--sui-shadow-md, 0 6rpx 24rpx rgba(0, 0, 0, 0.08));
+  transition: opacity var(--sui-duration-base, 300ms);
+}
+.sui-back-top--hover {
+  opacity: 0.7;
+}

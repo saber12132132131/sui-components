@@ -1,0 +1,21 @@
+<view
+  class="sui-checkbox custom-class {{disabled ? 'sui-checkbox--disabled' : ''}}"
+  style="{{customStyle}}"
+  bindtap="onTap"
+>
+  <view
+    wx:if="{{label && labelPosition === 'left'}}"
+    class="sui-checkbox__label label-class sui-checkbox__label--left"
+  >{{label}}</view>
+  <view
+    class="sui-checkbox__icon sui-checkbox__icon--{{shape}} {{checked ? 'sui-checkbox__icon--checked' : ''}}"
+    style="width:{{iconSize}}rpx;height:{{iconSize}}rpx;{{checked && color ? 'background:' + color + ';border-color:' + color : ''}}"
+  >
+    <sui-icon wx:if="{{checked}}" name="check" size="{{iconSize * 0.7}}" color="#ffffff" />
+  </view>
+  <view
+    wx:if="{{label && labelPosition === 'right'}}"
+    class="sui-checkbox__label label-class"
+  >{{label}}</view>
+  <slot />
+</view>

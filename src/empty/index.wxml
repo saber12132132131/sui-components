@@ -1,0 +1,14 @@
+<view class="sui-empty custom-class" style="{{customStyle}}">
+  <image wx:if="{{image}}" class="sui-empty__image" src="{{image}}" style="width:{{imageSize}}rpx;height:{{imageSize}}rpx;" mode="aspectFit" />
+  <view wx:elif="{{icon}}" class="sui-empty__icon">
+    <sui-icon name="{{icon}}" size="{{imageSize}}" color="{{iconColor || 'var(--sui-color-text-placeholder)'}}" />
+  </view>
+  <view wx:else class="sui-empty__icon">
+    <sui-icon name="inbox" size="{{imageSize}}" color="{{iconColor || 'var(--sui-color-text-placeholder)'}}" />
+  </view>
+  <text wx:if="{{description}}" class="sui-empty__description">{{description}}</text>
+  <slot />
+  <view wx:if="{{showButton}}" class="sui-empty__button" hover-class="sui-empty__button--hover" bindtap="onButton">
+    {{buttonText}}
+  </view>
+</view>

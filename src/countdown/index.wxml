@@ -1,0 +1,17 @@
+<view class="sui-countdown custom-class" style="{{customStyle}}">
+  <view wx:if="{{showDays && days !== '00'}}" class="sui-countdown__block">
+    <text class="sui-countdown__num" style="{{color ? 'color:' + color : ''}};{{background ? 'background:' + background : ''}};{{round ? 'border-radius:8rpx;' : ''}}">{{days}}</text>
+    <text class="sui-countdown__text">{{dayText}}</text>
+  </view>
+  <view class="sui-countdown__block">
+    <text class="sui-countdown__num" style="{{color ? 'color:' + color : ''}};{{background ? 'background:' + background : ''}};{{round ? 'border-radius:8rpx;' : ''}}">{{hours}}</text>
+  </view>
+  <text class="sui-countdown__sep">{{separator}}</text>
+  <view class="sui-countdown__block">
+    <text class="sui-countdown__num" style="{{color ? 'color:' + color : ''}};{{background ? 'background:' + background : ''}};{{round ? 'border-radius:8rpx;' : ''}}">{{minutes}}</text>
+  </view>
+  <text class="sui-countdown__sep">{{separator}}</text>
+  <view class="sui-countdown__block">
+    <text class="sui-countdown__num" style="{{color ? 'color:' + color : ''}};{{background ? 'background:' + background : ''}};{{round ? 'border-radius:8rpx;' : ''}}">{{seconds}}</text>
+  </view>
+</view>

@@ -1,0 +1,23 @@
+.sui-slider {
+  position: relative;
+  padding: var(--sui-space-md, 24rpx) 0;
+}
+.sui-slider__inner {
+  margin: 0;
+}
+.sui-slider__stops {
+  position: absolute;
+  top: 50%;
+  left: 24rpx;
+  right: 24rpx;
+  height: 0;
+  pointer-events: none;
+}
+.sui-slider__stop {
+  position: absolute;
+  top: -8rpx;
+  width: 4rpx;
+  height: 16rpx;
+  border-radius: 2rpx;
+  background: var(--sui-color-bg-light, #ffffff);
+}

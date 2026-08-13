@@ -1,0 +1,34 @@
+.sui-divider {
+  display: flex;
+  align-items: center;
+  margin: var(--sui-space-lg, 32rpx) 0;
+  color: var(--sui-color-text-secondary, #969799);
+  font-size: var(--sui-font-size-sm, 24rpx);
+}
+.sui-divider__line {
+  flex: 1;
+  height: 1rpx;
+  background: var(--sui-color-border, #ebedf0);
+}
+.sui-divider--dashed .sui-divider__line {
+  background: repeating-linear-gradient(
+    90deg,
+    var(--sui-color-border, #ebedf0) 0,
+    var(--sui-color-border, #ebedf0) 16rpx,
+    transparent 16rpx,
+    transparent 32rpx
+  );
+}
+.sui-divider--hairline .sui-divider__line {
+  transform: scaleY(0.5);
+}
+.sui-divider__text {
+  margin: 0 var(--sui-space-md, 24rpx);
+  white-space: nowrap;
+}
+.sui-divider--left .sui-divider__line:first-child {
+  flex: 0 0 80rpx;
+}
+.sui-divider--right .sui-divider__line:last-child {
+  flex: 0 0 80rpx;
+}

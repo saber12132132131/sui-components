@@ -1,0 +1,9 @@
+<view
+  wx:if="{{visible}}"
+  class="{{animClass}} custom-class"
+  style="{{animStyle}}{{customStyle}}"
+  bindtransitionend="onTransitionEnd"
+  bindanimationend="onTransitionEnd"
+>
+  <slot />
+</view>

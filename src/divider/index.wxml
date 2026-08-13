@@ -1,0 +1,5 @@
+<view class="sui-divider custom-class sui-divider--{{contentPosition}} {{dashed ? 'sui-divider--dashed' : ''}} {{hairline ? 'sui-divider--hairline' : ''}}" style="{{customStyle}}">
+  <view class="sui-divider__line" />
+  <text wx:if="{{text}}" class="sui-divider__text" style="{{textStyle}}">{{text}}</text>
+  <view wx:if="{{text}}" class="sui-divider__line" />
+</view>

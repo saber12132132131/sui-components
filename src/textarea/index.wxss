@@ -1,0 +1,29 @@
+.sui-textarea {
+  box-sizing: border-box;
+  padding: var(--sui-space-md, 24rpx);
+  background: var(--sui-color-bg-light, #ffffff);
+  border-radius: var(--sui-radius-md, 8rpx);
+  border: 1rpx solid var(--sui-color-border, #ebedf0);
+  font-size: var(--sui-font-size-md, 28rpx);
+}
+.sui-textarea__inner {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 96rpx;
+  line-height: 1.6;
+  color: var(--sui-color-text, #323233);
+}
+.sui-textarea__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: var(--sui-space-xs, 8rpx);
+}
+.sui-textarea__tips {
+  color: var(--sui-color-text-secondary, #969799);
+  font-size: var(--sui-font-size-xs, 20rpx);
+}
+.sui-textarea__count {
+  color: var(--sui-color-text-placeholder, #c8c9cc);
+  font-size: var(--sui-font-size-xs, 20rpx);
+}

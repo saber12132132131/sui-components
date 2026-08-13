@@ -1,0 +1,29 @@
+<view
+  class="sui-goods-card custom-class {{horizontal ? 'sui-goods-card--horizontal' : 'sui-goods-card--vertical'}}"
+  style="{{customStyle}}"
+  hover-class="sui-goods-card--hover"
+  bindtap="onClick"
+>
+  <view class="sui-goods-card__image-wrap">
+    <image class="sui-goods-card__image" src="{{goods.image}}" mode="aspectFill" style="{{horizontal ? 'width:' + imageSize + 'rpx;height:' + imageSize + 'rpx;' : 'width:100%;height:' + imageSize + 'rpx;'}}" />
+    <view wx:if="{{showTag && goods.tag}}" class="sui-goods-card__tag">
+      <text>{{goods.tag}}</text>
+    </view>
+  </view>
+  <view class="sui-goods-card__info">
+    <view class="sui-goods-card__title" style="-webkit-line-clamp:{{titleLines}};">{{goods.title}}</view>
+    <text wx:if="{{goods.desc}}" class="sui-goods-card__desc">{{goods.desc}}</text>
+    <view class="sui-goods-card__footer">
+      <view class="sui-goods-card__price">
+        <sui-price value="{{goods.price}}" fontSize="36" />
+        <sui-price wx:if="{{showOriginPrice && goods.originPrice}}" value="{{goods.originPrice}}" fontSize="22" line-through />
+      </view>
+      <view class="sui-goods-card__right">
+        <text wx:if="{{showSold && goods.sold}}" class="sui-goods-card__sold">已售{{goods.sold}}</text>
+        <view class="sui-goods-card__cart" catchtap="onCart">
+          <sui-icon name="cart" size="34" color="#ffffff" />
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

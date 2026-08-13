@@ -1,0 +1,20 @@
+<view class="sui-textarea custom-class" style="{{customStyle}}">
+  <textarea
+    class="sui-textarea__inner textarea-class"
+    value="{{value}}"
+    placeholder="{{placeholder}}"
+    placeholder-style="{{placeholderStyle}}"
+    disabled="{{disabled}}"
+    maxlength="{{maxlength}}"
+    auto-height="{{autoHeight}}"
+    style="{{autoHeight ? '' : 'height:' + rows * 48 + 'rpx;'}}"
+    bindinput="onInput"
+    bindfocus="onFocus"
+    bindblur="onBlur"
+    bindconfirm="onConfirm"
+  />
+  <view class="sui-textarea__footer">
+    <text wx:if="{{tips}}" class="sui-textarea__tips">{{tips}}</text>
+    <text wx:if="{{showCount}}" class="sui-textarea__count">{{value.length}}/{{maxlength}}</text>
+  </view>
+</view>

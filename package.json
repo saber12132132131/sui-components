@@ -1,0 +1,37 @@
+{
+  "name": "sui-components",
+  "version": "0.1.0",
+  "description": "sui-components - 原生微信小程序组件库（TS + WXSS，CSS 变量主题化）",
+  "main": "dist/index.js",
+  "miniprogram": "dist",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "npm run build && jest",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "jest": {
+    "testEnvironment": "jsdom",
+    "testMatch": [
+      "**/tests/components/**/*.test.js"
+    ],
+    "testTimeout": 30000
+  },
+  "keywords": [
+    "weapp",
+    "miniprogram",
+    "wechat",
+    "components",
+    "ui"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "miniprogram-api-typings": "^4.0.1",
+    "miniprogram-simulate": "^1.6.2",
+    "typescript": "^5.5.0"
+  }
+}

@@ -1,0 +1,20 @@
+<view class="sui-navbar custom-class">
+  <view wx:if="{{placeholder && fixed && immersive}}" class="sui-navbar__placeholder" style="height:{{menuRect ? menuRect.bottom + 8 : statusBarHeight + navHeight}}px;" />
+  <view
+    class="sui-navbar__bar {{fixed ? 'sui-navbar__bar--fixed' : ''}} {{immersive ? 'sui-navbar__bar--immersive' : ''}}"
+    style="{{background ? 'background:' + background : ''}}{{color ? 'color:' + color : ''}}{{customStyle}}"
+  >
+    <view class="sui-navbar__left" style="height:{{menuRect ? menuRect.bottom - menuRect.top : 64}}px;">
+      <view wx:if="{{showBack}}" class="sui-navbar__btn" hover-class="sui-navbar__btn--hover" bindtap="onBack">
+        <sui-icon name="arrow-left" size="40" color="{{color || '#000000'}}" />
+      </view>
+      <view wx:if="{{showHome}}" class="sui-navbar__btn" hover-class="sui-navbar__btn--hover" bindtap="onHome">
+        <sui-icon name="home" size="36" color="{{color || '#000000'}}" />
+      </view>
+    </view>
+    <view class="sui-navbar__title title-class">{{title}}</view>
+    <view class="sui-navbar__right">
+      <slot name="right" />
+    </view>
+  </view>
+</view>

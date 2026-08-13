@@ -1,0 +1,52 @@
+<view class="demo-section">
+  <text class="demo-section__title">空状态 empty</text>
+  <sui-empty description="暂无订单" icon="inbox" />
+  <sui-empty description="网络异常，点击重试" icon="error" show-button button-text="重新加载" />
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">折叠面板 collapse</text>
+  <sui-collapse value="{{collapseValue}}" bind:change="onCollapse">
+    <sui-collapse-item name="p1" title="什么是 sui-components？">
+      sui-components 是一套原生微信小程序组件库，基于 TypeScript 开发，支持 CSS 变量主题化。
+    </sui-collapse-item>
+    <sui-collapse-item name="p2" title="如何使用？">
+      构建 npm 后通过 usingComponents 引入即可，详细用法见 README。
+    </sui-collapse-item>
+    <sui-collapse-item name="p3" title="支持主题定制吗？" disabled>
+      支持，通过覆盖 CSS 变量即可定制主题色。
+    </sui-collapse-item>
+  </sui-collapse>
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">轮播 swiper</text>
+  <sui-swiper
+    list="{{[{image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600', title: '第一张'}, {image: 'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600', title: '第二张'}, {image: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600', title: '第三张'}]}}"
+    height="300"
+    show-title
+    indicator="dots-bar"
+  />
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">宫格 grid</text>
+  <sui-grid
+    list="{{[{icon: 'home', text: '首页'}, {icon: 'user', text: '我的'}, {icon: 'cart', text: '购物车'}, {icon: 'gift', text: '领券'}, {icon: 'fire', text: '热卖'}, {icon: 'scan', text: '扫一扫'}, {icon: 'location', text: '地址'}, {icon: 'settings', text: '设置'}]}}"
+    column-num="4"
+  />
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">步骤条 steps</text>
+  <sui-steps steps="{{[{text: '下单'}, {text: '支付'}, {text: '发货'}, {text: '完成'}]}}" active="1" />
+  <view style="height: 24rpx" />
+  <sui-steps steps="{{[{text: '注册'}, {text: '实名'}, {text: '完成'}]}}" active="2" direction="vertical" />
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">时间线 timeline</text>
+  <sui-timeline
+    items="{{[{title: '订单已签收', time: '2024-01-02 12:00', icon: 'check'}, {title: '包裹已送达配送站', time: '2024-01-02 10:30'}, {title: '包裹已发货', time: '2024-01-01 09:00'}, {title: '商家已接单', time: '2023-12-31 18:20'}]}}"
+  />
+</view>

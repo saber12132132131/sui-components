@@ -1,0 +1,21 @@
+<button
+  class="sui-btn sui-btn--{{type}} sui-btn--{{size}} custom-class {{plain ? 'sui-btn--plain' : ''}} {{round ? 'sui-btn--round' : ''}} {{square ? 'sui-btn--square' : ''}} {{block ? 'sui-btn--block' : ''}}"
+  style="{{customStyle}}"
+  disabled="{{disabled || loading}}"
+  loading="{{loading}}"
+  open-type="{{openType}}"
+  hover-class="{{disabled || loading ? 'none' : 'sui-btn--hover'}}"
+  hover-start-time="20"
+  hover-stay-time="80"
+  bindtap="onTap"
+  bind:getuserinfo="onOpenTypeEvent"
+  bind:contact="onOpenTypeEvent"
+  bind:getphonenumber="onOpenTypeEvent"
+  bind:opensetting="onOpenTypeEvent"
+  bind:chooseavatar="onOpenTypeEvent"
+  bind:launchapp="onOpenTypeEvent"
+>
+  <slot wx:if="{{!loading}}" />
+  <slot name="loading" wx:elif="{{loadingText}}" />
+  <text wx:else class="sui-btn__loading-text">{{loadingText}}</text>
+</button>

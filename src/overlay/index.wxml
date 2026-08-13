@@ -1,0 +1,9 @@
+<view
+  wx:if="{{show}}"
+  class="sui-overlay custom-class"
+  style="z-index:{{zIndex}};background:{{backgroundColor || 'rgba(0,0,0,' + opacity + ')'}};transition:opacity {{duration}}ms;{{customStyle}}"
+  catch:touchmove="noop"
+  bindtap="onClick"
+>
+  <slot />
+</view>

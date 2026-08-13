@@ -1,0 +1,30 @@
+.sui-progress {
+  display: flex;
+  align-items: center;
+}
+.sui-progress__track {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+}
+.sui-progress__bar {
+  height: 100%;
+  transition: width var(--sui-duration-base, 300ms) ease;
+  overflow: hidden;
+}
+.sui-progress__text-inside {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+  font-size: var(--sui-font-size-xs, 20rpx);
+  color: #ffffff;
+  padding-right: 12rpx;
+  box-sizing: border-box;
+}
+.sui-progress__text-outside {
+  flex-shrink: 0;
+  margin-left: var(--sui-space-sm, 16rpx);
+  font-size: var(--sui-font-size-sm, 24rpx);
+  color: var(--sui-color-text, #323233);
+}

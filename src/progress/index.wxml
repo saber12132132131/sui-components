@@ -1,0 +1,11 @@
+<view class="sui-progress custom-class" style="{{customStyle}}" bindtap="onClick">
+  <view class="sui-progress__track" style="height:{{strokeWidth}}rpx;background:{{inactiveColor || 'var(--sui-color-border)'}};{{round ? 'border-radius:' + strokeWidth + 'rpx;' : ''}}">
+    <view
+      class="sui-progress__bar"
+      style="width:{{displayPercentage}}%;background:{{activeColor || 'var(--sui-color-primary)'}};{{round ? 'border-radius:' + strokeWidth + 'rpx;' : ''}}"
+    >
+      <text wx:if="{{showText && textPosition === 'inside' && displayPercentage > 12}}" class="sui-progress__text-inside">{{pivotText || displayPercentage + '%'}}</text>
+    </view>
+  </view>
+  <view wx:if="{{showText && textPosition === 'outside'}}" class="sui-progress__text-outside">{{pivotText || displayPercentage + '%'}}</view>
+</view>

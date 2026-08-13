@@ -1,0 +1,24 @@
+<view class="sui-slider custom-class" style="{{customStyle}}">
+  <slider
+    class="sui-slider__inner"
+    value="{{dragValue}}"
+    min="{{min}}"
+    max="{{max}}"
+    step="{{step}}"
+    disabled="{{disabled}}"
+    block-size="{{blockSize}}"
+    activeColor="{{activeColor || 'var(--sui-color-primary)'}}"
+    backgroundColor="{{inactiveColor || 'var(--sui-color-border)'}}"
+    show-value="{{showValue}}"
+    bindchanging="onChanging"
+    bindchange="onChange"
+  />
+  <view wx:if="{{showStops}}" class="sui-slider__stops">
+    <view
+      wx:for="{{stops}}"
+      wx:key="index"
+      class="sui-slider__stop"
+      style="left:{{item}}%;"
+    />
+  </view>
+</view>

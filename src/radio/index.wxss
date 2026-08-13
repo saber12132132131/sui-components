@@ -1,0 +1,34 @@
+.sui-radio {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+}
+.sui-radio--disabled {
+  opacity: 0.5;
+}
+.sui-radio__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  border: 2rpx solid var(--sui-color-text-placeholder, #c8c9cc);
+  border-radius: 50%;
+  transition: border-color var(--sui-duration-base, 300ms);
+}
+.sui-radio__icon--checked {
+  border-color: var(--sui-color-primary, #1677ff);
+}
+.sui-radio__dot {
+  width: 60%;
+  height: 60%;
+  border-radius: 50%;
+  background: var(--sui-color-primary, #1677ff);
+}
+.sui-radio__label {
+  margin: 0 var(--sui-space-sm, 16rpx);
+  font-size: var(--sui-font-size-md, 28rpx);
+  color: var(--sui-color-text, #323233);
+}
+.sui-radio__label--left {
+  margin-left: 0;
+}

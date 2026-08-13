@@ -1,0 +1,34 @@
+<view class="sui-steps sui-steps--{{direction}} custom-class" style="{{customStyle}}">
+  <view
+    wx:for="{{steps}}"
+    wx:key="index"
+    class="sui-steps__item sui-steps__item--{{index < active ? 'finish' : index === active ? 'active' : 'wait'}}"
+    data-index="{{index}}"
+    bindtap="onClick"
+  >
+    <view class="sui-steps__head">
+      <view
+        class="sui-steps__circle"
+        style="{{index <= active && activeColor ? 'background:' + activeColor + ';border-color:' + activeColor : 'border-color:' + inactiveColor}}"
+      >
+        <sui-icon wx:if="{{index < active && finishIcon}}" name="{{finishIcon}}" size="28" color="#ffffff" />
+        <sui-icon wx:elif="{{index === active && activeIcon}}" name="{{activeIcon}}" size="28" color="#ffffff" />
+        <text wx:else style="{{index <= active && activeColor ? 'color:#ffffff' : 'color:' + inactiveColor}}">{{index + 1}}</text>
+      </view>
+      <view
+        wx:if="{{line && direction === 'horizontal'}}"
+        class="sui-steps__line"
+        style="{{index < active ? 'background:' + (activeColor || 'var(--sui-color-primary)') : 'background:' + (inactiveColor || 'var(--sui-color-border)')}}"
+      />
+    </view>
+    <view class="sui-steps__body">
+      <text class="sui-steps__text" style="{{index <= active ? 'color:' + (activeColor || 'var(--sui-color-text)') : 'color:' + (inactiveColor || 'var(--sui-color-text-secondary)')}}">{{item.text}}</text>
+      <text wx:if="{{item.desc}}" class="sui-steps__desc">{{item.desc}}</text>
+    </view>
+    <view
+      wx:if="{{line && direction === 'vertical' && index < steps.length - 1}}"
+      class="sui-steps__vline"
+      style="{{index < active ? 'background:' + (activeColor || 'var(--sui-color-primary)') : 'background:' + (inactiveColor || 'var(--sui-color-border)')}}"
+    />
+  </view>
+</view>

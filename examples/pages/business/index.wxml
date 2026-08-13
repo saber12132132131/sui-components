@@ -1,0 +1,27 @@
+<view class="demo-section">
+  <text class="demo-section__title">金额 price</text>
+  <view class="demo-row">
+    <sui-price value="199900" />
+    <sui-price value="199900" color="#07c160" />
+    <sui-price value="123456789" thousands />
+    <sui-price value="199900" line-through />
+    <sui-price value="999" decimal-length="0" />
+  </view>
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">倒计时 countdown</text>
+  <sui-countdown timestamp="{{endTime}}" show-days bind:finish="onCountdownFinish" />
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">商品卡片 goods-card（横向）</text>
+  <sui-goods-card goods="{{goods}}" bind:cart="onCart" bind:click="onGoodsClick" />
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">商品卡片 goods-card（纵向）</text>
+  <view class="demo-vertical">
+    <sui-goods-card goods="{{goods}}" horizontal="{{false}}" image-size="320" bind:cart="onCart" />
+  </view>
+</view>

@@ -1,0 +1,93 @@
+.sui-goods-card {
+  display: flex;
+  box-sizing: border-box;
+  padding: var(--sui-space-md, 24rpx);
+  background: var(--sui-color-bg-light, #ffffff);
+  border-radius: var(--sui-radius-md, 8rpx);
+}
+.sui-goods-card--horizontal {
+  flex-direction: row;
+}
+.sui-goods-card--vertical {
+  flex-direction: column;
+}
+.sui-goods-card--hover {
+  opacity: 0.9;
+}
+.sui-goods-card__image-wrap {
+  position: relative;
+  flex-shrink: 0;
+  border-radius: var(--sui-radius-md, 8rpx);
+  overflow: hidden;
+}
+.sui-goods-card__image {
+  display: block;
+}
+.sui-goods-card--horizontal .sui-goods-card__info {
+  flex: 1;
+  min-width: 0;
+  margin-left: var(--sui-space-md, 24rpx);
+  display: flex;
+  flex-direction: column;
+}
+.sui-goods-card--vertical .sui-goods-card__info {
+  margin-top: var(--sui-space-sm, 16rpx);
+}
+.sui-goods-card__tag {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 4rpx 12rpx;
+  border-radius: 0 0 var(--sui-radius-md, 8rpx) 0;
+  background: var(--sui-color-danger, #ee0a24);
+  color: #ffffff;
+  font-size: var(--sui-font-size-xs, 20rpx);
+}
+.sui-goods-card__title {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: var(--sui-font-size-md, 28rpx);
+  color: var(--sui-color-text, #323233);
+  line-height: 1.4;
+  word-break: break-all;
+}
+.sui-goods-card__desc {
+  margin-top: var(--sui-space-xs, 8rpx);
+  font-size: var(--sui-font-size-xs, 20rpx);
+  color: var(--sui-color-text-secondary, #969799);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+  overflow: hidden;
+}
+.sui-goods-card__footer {
+  margin-top: auto;
+  padding-top: var(--sui-space-sm, 16rpx);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+.sui-goods-card__price {
+  display: flex;
+  align-items: baseline;
+  gap: var(--sui-space-sm, 16rpx);
+}
+.sui-goods-card__right {
+  display: flex;
+  align-items: center;
+  gap: var(--sui-space-sm, 16rpx);
+}
+.sui-goods-card__sold {
+  font-size: var(--sui-font-size-xs, 20rpx);
+  color: var(--sui-color-text-placeholder, #c8c9cc);
+}
+.sui-goods-card__cart {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56rpx;
+  height: 56rpx;
+  border-radius: 50%;
+  background: var(--sui-color-primary, #1677ff);
+}

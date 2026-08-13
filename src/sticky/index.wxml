@@ -1,0 +1,5 @@
+<view class="sui-sticky custom-class" style="{{wrapStyle}}{{customStyle}}">
+  <view class="sui-sticky__content" style="{{contentStyle}}">
+    <slot />
+  </view>
+</view>

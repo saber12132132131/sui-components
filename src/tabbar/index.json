@@ -1,0 +1,7 @@
+{
+  "component": true,
+  "usingComponents": {
+    "sui-icon": "../icon/index",
+    "sui-badge": "../badge/index"
+  }
+}

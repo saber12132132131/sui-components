@@ -1,0 +1,31 @@
+.sui-stepper {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+}
+.sui-stepper__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56rpx;
+  height: 56rpx;
+  box-sizing: border-box;
+  border: 1rpx solid var(--sui-color-primary, #1677ff);
+  border-radius: var(--sui-radius-md, 8rpx);
+  background: var(--sui-color-bg-light, #ffffff);
+}
+.sui-stepper__btn--disabled {
+  border-color: var(--sui-color-border, #ebedf0);
+  background: var(--sui-color-bg, #f7f8fa);
+}
+.sui-stepper__input {
+  height: 56rpx;
+  margin: 0 var(--sui-space-xs, 8rpx);
+  box-sizing: border-box;
+  border: 1rpx solid var(--sui-color-primary, #1677ff);
+  border-radius: var(--sui-radius-md, 8rpx);
+  background: var(--sui-color-bg, #f7f8fa);
+  font-size: var(--sui-font-size-md, 28rpx);
+  text-align: center;
+  color: var(--sui-color-text, #323233);
+}

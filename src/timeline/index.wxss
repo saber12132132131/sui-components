@@ -1,0 +1,58 @@
+.sui-timeline__item {
+  display: flex;
+}
+.sui-timeline__rail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-right: var(--sui-space-md, 24rpx);
+}
+.sui-timeline__node {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40rpx;
+  height: 40rpx;
+  box-sizing: border-box;
+  border-radius: 50%;
+  background: var(--sui-color-primary, #1677ff);
+  flex-shrink: 0;
+}
+.sui-timeline__line {
+  flex: 1;
+  width: 2rpx;
+  margin: 4rpx 0;
+  background: var(--sui-color-border, #ebedf0);
+}
+.sui-timeline__content {
+  flex: 1;
+  padding-bottom: var(--sui-space-lg, 32rpx);
+}
+.sui-timeline__title {
+  display: block;
+  font-size: var(--sui-font-size-md, 28rpx);
+  color: var(--sui-color-text, #323233);
+}
+.sui-timeline__time {
+  display: block;
+  margin-top: 4rpx;
+  font-size: var(--sui-font-size-xs, 20rpx);
+  color: var(--sui-color-text-secondary, #969799);
+}
+.sui-timeline__desc {
+  display: block;
+  margin-top: var(--sui-space-xs, 8rpx);
+  font-size: var(--sui-font-size-sm, 24rpx);
+  color: var(--sui-color-text-secondary, #969799);
+  line-height: 1.5;
+}
+.sui-timeline--reverse .sui-timeline__item {
+  flex-direction: row-reverse;
+}
+.sui-timeline--reverse .sui-timeline__rail {
+  margin-right: 0;
+  margin-left: var(--sui-space-md, 24rpx);
+}
+.sui-timeline--reverse .sui-timeline__content {
+  text-align: right;
+}

@@ -1,0 +1,12 @@
+<view
+  wx:if="{{show}}"
+  class="sui-loading custom-class"
+  style="{{customStyle}}"
+  catch:touchmove="noop"
+>
+  <view wx:if="{{mask}}" class="sui-loading__mask" />
+  <view class="sui-loading__content">
+    <view class="sui-loading__spinner" style="{{color ? 'border-color:' + color + ';border-top-color:transparent;' : ''}}" />
+    <text wx:if="{{text}}" class="sui-loading__text">{{text}}</text>
+  </view>
+</view>

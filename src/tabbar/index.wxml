@@ -1,0 +1,23 @@
+<view class="sui-tabbar custom-class">
+  <view wx:if="{{placeholder && fixed}}" class="sui-tabbar__placeholder" />
+  <view
+    class="sui-tabbar__bar {{fixed ? 'sui-tabbar__bar--fixed' : ''}} {{safeAreaInsetBottom ? 'sui-tabbar__bar--safe' : ''}}"
+    style="{{background ? 'background:' + background : ''}}{{customStyle}}"
+  >
+    <view
+      wx:for="{{list}}"
+      wx:key="pagePath"
+      class="sui-tabbar__item {{active === index ? 'sui-tabbar__item--active' : ''}}"
+      style="{{active === index ? 'color:' + (activeColor || 'var(--sui-color-primary)') : 'color:' + (inactiveColor || 'var(--sui-color-text-secondary)')}}"
+      data-index="{{index}}"
+      bindtap="onTap"
+    >
+      <sui-badge dot="{{dot}}" content="{{badge}}" show="{{!!badge || dot}}">
+        <view class="sui-tabbar__icon">
+          <sui-icon name="{{active === index && item.activeIcon ? item.activeIcon : item.icon}}" size="44" />
+        </view>
+      </sui-badge>
+      <text class="sui-tabbar__text">{{item.text}}</text>
+    </view>
+  </view>
+</view>

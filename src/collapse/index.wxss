@@ -1,0 +1,5 @@
+.sui-collapse {
+  background: var(--sui-color-bg-light, #ffffff);
+  border-radius: var(--sui-radius-md, 8rpx);
+  overflow: hidden;
+}

@@ -1,0 +1,21 @@
+<view class="sui-rate custom-class" style="{{customStyle}}">
+  <view
+    wx:for="{{stars}}"
+    wx:key="*this"
+    class="sui-rate__item"
+    data-index="{{item}}"
+    data-half="{{allowHalf && value - item <= 0.5 && value > item}}"
+    bindtap="onTap"
+  >
+    <view class="sui-rate__void" style="{{voidColor ? 'color:' + voidColor : ''}}">
+      <sui-icon name="star" size="{{size}}" color="{{voidColor || 'var(--sui-color-text-placeholder)'}}" />
+    </view>
+    <view
+      class="sui-rate__active"
+      style="width:{{value >= item + 1 ? '100%' : value > item ? (value - item) * 100 + '%' : '0%'}};"
+    >
+      <sui-icon name="star" size="{{size}}" color="{{activeColor || 'var(--sui-color-warning)'}}" />
+    </view>
+  </view>
+  <text wx:if="{{showText}}" class="sui-rate__text">{{text || value}}</text>
+</view>

@@ -1,0 +1,69 @@
+<view class="demo-section">
+  <text class="demo-section__title">轻提示 toast</text>
+  <view class="demo-row">
+    <sui-button size="small" type="success" data-type="success" data-message="操作成功" bind:click="showToast">成功提示</sui-button>
+    <sui-button size="small" type="danger" data-type="error" data-message="操作失败" bind:click="showToast">失败提示</sui-button>
+    <sui-button size="small" data-message="纯文字提示" bind:click="showToast">纯文字</sui-button>
+  </view>
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">对话框 dialog</text>
+  <view class="demo-row">
+    <sui-button size="small" type="primary" bind:click="openDialog">打开对话框</sui-button>
+  </view>
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">加载 loading</text>
+  <view class="demo-row">
+    <sui-button size="small" type="primary" bind:click="openLoading">显示加载 1.5s</sui-button>
+  </view>
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">骨架屏 skeleton</text>
+  <sui-skeleton title avatar row="3" />
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">弹出层 popup</text>
+  <view class="demo-row">
+    <sui-button size="small" type="primary" bind:click="openPopup">底部弹出</sui-button>
+  </view>
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">动作面板 action-sheet</text>
+  <view class="demo-row">
+    <sui-button size="small" type="primary" bind:click="openSheet">打开动作面板</sui-button>
+  </view>
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">通知栏 notice-bar</text>
+  <sui-notice-bar text="系统将于今晚 23:00-24:00 进行维护，请提前保存数据，感谢您的理解与支持！" />
+  <view style="height:16rpx" />
+  <sui-notice-bar type="warning" text="您的账号存在安全风险，请尽快修改密码" closable />
+  <view style="height:16rpx" />
+  <sui-notice-bar type="danger" icon="warning" text="网络连接失败，请检查网络设置" />
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">进度条 progress</text>
+  <sui-progress percentage="30" />
+  <view style="height:24rpx" />
+  <sui-progress percentage="70" active-color="#07c160" />
+  <view style="height:24rpx" />
+  <sui-progress percentage="90" text-position="outside" />
+</view>
+
+<sui-toast show="{{toastShow}}" message="{{toastMessage}}" type="{{toastType}}" bind:close="closeToast" />
+<sui-dialog show="{{dialogShow}}" title="温馨提示" content="这是一段对话框内容，支持自定义插槽与按钮文案" confirm-text="知道了" cancel-text="再想想" bind:confirm="confirmDialog" bind:cancel="closeDialog" bind:close="closeDialog" />
+<sui-loading show="{{loadingShow}}" text="加载中..." />
+<sui-popup show="{{popupShow}}" position="bottom" round show-close bind:close="closePopup">
+  <view style="padding: 60rpx 40rpx; text-align: center;">
+    <text>底部弹出层内容</text>
+  </view>
+</sui-popup>
+<sui-action-sheet show="{{sheetShow}}" title="请选择操作" actions="{{[{name: '分享给好友', subname: '分享'}, {name: '复制链接'}, {name: '删除', color: '#ee0a24'}]}}" bind:select="onSheetSelect" bind:close="closeSheet" />

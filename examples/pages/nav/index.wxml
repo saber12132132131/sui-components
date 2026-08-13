@@ -1,0 +1,33 @@
+<view class="demo-section">
+  <text class="demo-section__title">标签页 tabs</text>
+  <sui-tabs tabs="{{[{title: '全部'}, {title: '待付款'}, {title: '待发货'}, {title: '已完成'}]}}" active="{{tabActive}}" bind:change="onTabChange" sticky />
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">导航栏 navbar（自定义导航）</text>
+  <sui-navbar title="自定义导航栏" show-back show-home />
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">吸顶 sticky</text>
+  <sui-sticky offset-top="0">
+    <view class="demo-sticky-demo">吸顶内容（配合 tabs 使用）</view>
+  </sui-sticky>
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">返回顶部 back-top</text>
+  <view class="demo-scroll-hint">向下滚动页面超过 200px 后右下角会出现返回顶部按钮</view>
+  <sui-back-top show="{{backTopShow}}" />
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">标签栏 tabbar</text>
+  <sui-tabbar
+    list="{{[{pagePath: '/pages/nav/index', text: '首页', icon: 'home'}, {pagePath: '/pages/nav/index', text: '分类', icon: 'grid'}, {pagePath: '/pages/nav/index', text: '购物车', icon: 'cart', badge: 3}, {pagePath: '/pages/nav/index', text: '我的', icon: 'user'}]}}"
+    active="{{tabbarActive}}"
+    bind:change="onTabbarChange"
+    fixed="{{false}}"
+    placeholder="{{false}}"
+  />
+</view>

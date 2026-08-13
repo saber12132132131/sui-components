@@ -1,0 +1,108 @@
+.sui-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: 1rpx solid var(--sui-color-border, #ebedf0);
+  border-radius: var(--sui-radius-md, 8rpx);
+  background: var(--sui-color-bg-light, #ffffff);
+  color: var(--sui-color-text, #323233);
+  font-family: var(--sui-font-family, -apple-system, sans-serif);
+  font-size: var(--sui-font-size-md, 28rpx);
+  line-height: 1.4;
+  transition: opacity var(--sui-duration-base, 300ms), background var(--sui-duration-base, 300ms);
+}
+.sui-btn::after {
+  border: none;
+}
+.sui-btn--hover {
+  opacity: 0.7;
+}
+.sui-btn--disabled,
+.sui-btn[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* 类型 */
+.sui-btn--primary {
+  background: var(--sui-color-primary, #1677ff);
+  border-color: var(--sui-color-primary, #1677ff);
+  color: #ffffff;
+}
+.sui-btn--success {
+  background: var(--sui-color-success, #07c160);
+  border-color: var(--sui-color-success, #07c160);
+  color: #ffffff;
+}
+.sui-btn--warning {
+  background: var(--sui-color-warning, #ff976a);
+  border-color: var(--sui-color-warning, #ff976a);
+  color: #ffffff;
+}
+.sui-btn--danger {
+  background: var(--sui-color-danger, #ee0a24);
+  border-color: var(--sui-color-danger, #ee0a24);
+  color: #ffffff;
+}
+
+/* 朴素 */
+.sui-btn--plain {
+  background: transparent;
+}
+.sui-btn--plain.sui-btn--primary {
+  color: var(--sui-color-primary, #1677ff);
+}
+.sui-btn--plain.sui-btn--success {
+  color: var(--sui-color-success, #07c160);
+}
+.sui-btn--plain.sui-btn--warning {
+  color: var(--sui-color-warning, #ff976a);
+}
+.sui-btn--plain.sui-btn--danger {
+  color: var(--sui-color-danger, #ee0a24);
+}
+
+/* 尺寸 */
+.sui-btn--large {
+  min-width: 240rpx;
+  padding: 0 var(--sui-space-lg, 32rpx);
+  height: 100rpx;
+  font-size: var(--sui-font-size-lg, 32rpx);
+}
+.sui-btn--normal {
+  min-width: 160rpx;
+  padding: 0 var(--sui-space-md, 24rpx);
+  height: 80rpx;
+}
+.sui-btn--small {
+  min-width: 120rpx;
+  padding: 0 var(--sui-space-sm, 16rpx);
+  height: 60rpx;
+  font-size: var(--sui-font-size-sm, 24rpx);
+}
+.sui-btn--mini {
+  min-width: 88rpx;
+  padding: 0 12rpx;
+  height: 44rpx;
+  font-size: var(--sui-font-size-xs, 20rpx);
+}
+
+/* 形状 */
+.sui-btn--round {
+  border-radius: var(--sui-radius-round, 9999rpx);
+}
+.sui-btn--square {
+  border-radius: 0;
+}
+.sui-btn--block {
+  display: flex;
+  width: 100%;
+}
+
+.sui-btn__loading-text {
+  margin-left: 12rpx;
+}

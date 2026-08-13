@@ -1,0 +1,16 @@
+.sui-price {
+  display: inline-flex;
+  align-items: baseline;
+  color: var(--sui-color-danger, #ee0a24);
+  line-height: 1;
+}
+.sui-price--bold {
+  font-weight: 600;
+}
+.sui-price--line-through {
+  text-decoration: line-through;
+  color: var(--sui-color-text-secondary, #969799);
+}
+.sui-price__symbol {
+  margin-right: 2rpx;
+}

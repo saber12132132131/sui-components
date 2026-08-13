@@ -1,0 +1,87 @@
+<view class="demo-section">
+  <text class="demo-section__title">按钮 button</text>
+  <view class="demo-row">
+    <sui-button type="primary">主要按钮</sui-button>
+    <sui-button type="success">成功按钮</sui-button>
+    <sui-button type="warning">警告按钮</sui-button>
+    <sui-button type="danger">危险按钮</sui-button>
+    <sui-button plain type="primary">朴素按钮</sui-button>
+    <sui-button type="primary" round>胶囊按钮</sui-button>
+    <sui-button size="small">小按钮</sui-button>
+    <sui-button size="mini">迷你按钮</sui-button>
+    <sui-button disabled>禁用按钮</sui-button>
+    <sui-button loading type="primary">加载中</sui-button>
+  </view>
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">图标 icon</text>
+  <view class="demo-row">
+    <sui-icon name="home" size="48" color="#1677ff" />
+    <sui-icon name="user" size="48" color="#07c160" />
+    <sui-icon name="cart" size="48" color="#ff976a" />
+    <sui-icon name="star-filled" size="48" color="#ffb800" />
+    <sui-icon name="heart-filled" size="48" color="#ee0a24" />
+    <sui-icon name="search" size="48" />
+    <sui-icon name="loading" size="48" />
+    <sui-icon name="phone" size="48" />
+    <sui-icon name="location" size="48" />
+    <sui-icon name="clock" size="48" />
+    <sui-icon name="calendar" size="48" />
+    <sui-icon name="eye" size="48" />
+    <sui-icon name="gift" size="48" />
+    <sui-icon name="fire" size="48" />
+  </view>
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">标签 tag</text>
+  <view class="demo-row">
+    <sui-tag type="primary" text="标签" />
+    <sui-tag type="success" text="成功" />
+    <sui-tag type="warning" text="警告" />
+    <sui-tag type="danger" text="危险" />
+    <sui-tag plain type="primary" text="朴素" />
+    <sui-tag round type="success" text="胶囊" />
+    <sui-tag type="primary" text="可关闭" closable />
+  </view>
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">徽标 badge</text>
+  <view class="demo-row">
+    <sui-badge content="5"><sui-button size="mini">默认</sui-button></sui-badge>
+    <sui-badge content="100" max="99"><sui-button size="mini">超限</sui-button></sui-badge>
+    <sui-badge dot><sui-button size="mini">红点</sui-button></sui-badge>
+    <sui-badge content="新" color="#07c160"><sui-button size="mini">自定义色</sui-button></sui-badge>
+  </view>
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">单元格 cell</text>
+  <sui-cell title="标题" value="内容" bind:click="onCellClick" />
+  <sui-cell title="带描述" label="这里是描述文字" isLink />
+  <sui-cell title="带图标" icon="home" value="图标单元格" />
+  <sui-cell title="带箭头" value="去设置" isLink arrow-direction="down" />
+  <sui-cell title="右侧插槽" isLink>
+    <sui-tag slot="value" type="danger" text="自定义" />
+  </sui-cell>
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">分割线 divider</text>
+  <sui-divider />
+  <sui-divider text="居中文字" />
+  <sui-divider text="靠左" content-position="left" />
+  <sui-divider text="虚线" dashed />
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">头像 avatar</text>
+  <view class="demo-row">
+    <sui-avatar name="张三" round />
+    <sui-avatar name="李四" size="120" round bg-color="#1677ff" />
+    <sui-avatar src="{{avatarSrc}}" round bind:error="onAvatarError" />
+    <sui-avatar name="王" size="160" round bg-color="#07c160" />
+  </view>
+</view>

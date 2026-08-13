@@ -1,0 +1,30 @@
+.sui-badge__wrap {
+  position: relative;
+  display: inline-block;
+}
+.sui-badge {
+  position: absolute;
+  top: -10rpx;
+  right: -8rpx;
+  z-index: 1;
+  min-width: 28rpx;
+  height: 28rpx;
+  padding: 0 8rpx;
+  box-sizing: border-box;
+  border-radius: var(--sui-radius-round, 9999rpx);
+  background: var(--sui-color-danger, #ee0a24);
+  color: #ffffff;
+  font-size: var(--sui-font-size-xs, 20rpx);
+  line-height: 28rpx;
+  text-align: center;
+  white-space: nowrap;
+}
+.sui-badge--dot {
+  min-width: 14rpx;
+  width: 14rpx;
+  height: 14rpx;
+  padding: 0;
+  top: -4rpx;
+  right: -4rpx;
+  border-radius: var(--sui-radius-round, 9999rpx);
+}

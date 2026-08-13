@@ -1,0 +1,26 @@
+.sui-rate {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+}
+.sui-rate__item {
+  position: relative;
+  margin-right: var(--sui-space-xs, 8rpx);
+  line-height: 1;
+}
+.sui-rate__void {
+  display: inline-flex;
+}
+.sui-rate__active {
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+  display: inline-flex;
+  white-space: nowrap;
+}
+.sui-rate__text {
+  margin-left: var(--sui-space-sm, 16rpx);
+  font-size: var(--sui-font-size-sm, 24rpx);
+  color: var(--sui-color-warning, #ff976a);
+}

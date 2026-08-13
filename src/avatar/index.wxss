@@ -1,0 +1,23 @@
+.sui-avatar {
+  position: relative;
+  display: inline-block;
+  box-sizing: border-box;
+  border-radius: var(--sui-radius-md, 8rpx);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.sui-avatar--round {
+  border-radius: 50%;
+}
+.sui-avatar__img {
+  width: 100%;
+  height: 100%;
+}
+.sui-avatar__placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  font-weight: 500;
+}

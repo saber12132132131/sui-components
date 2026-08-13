@@ -1,0 +1,8 @@
+<view
+  class="sui-price custom-class {{lineThrough ? 'sui-price--line-through' : ''}} {{bold ? 'sui-price--bold' : ''}}"
+  style="{{color ? 'color:' + color : ''}};{{customStyle}}"
+>
+  <text wx:if="{{showSymbol}}" class="sui-price__symbol symbol-class" style="font-size:{{symbolFontSize}}rpx;">{{symbol}}</text>
+  <text class="sui-price__integer integer-class" style="font-size:{{fontSize}}rpx;">{{integerPart}}</text>
+  <text wx:if="{{decimalPart}}" class="sui-price__decimal decimal-class" style="font-size:{{symbolFontSize}}rpx;">{{decimalPart}}</text>
+</view>

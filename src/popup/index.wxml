@@ -1,0 +1,19 @@
+<sui-overlay
+  show="{{show}}"
+  duration="{{duration}}"
+  z-index="{{zIndex}}"
+  close-on-click="{{closeOnClickOverlay}}"
+  bind:close="onOverlayClose"
+  bind:click="noop"
+>
+  <view
+    class="sui-popup sui-popup--{{position}} {{round ? 'sui-popup--round' : ''}} {{fullScreen ? 'sui-popup--fullscreen' : ''}}"
+    style="transition-duration:{{duration}}ms;{{safeAreaInsetTop ? 'padding-top:env(safe-area-inset-top);' : ''}}{{safeAreaInsetBottom ? 'padding-bottom:env(safe-area-inset-bottom);' : ''}}{{customStyle}}"
+    catch:touchmove="noop"
+  >
+    <view wx:if="{{showClose}}" class="sui-popup__close" catchtap="onClose">
+      <sui-icon name="close" size="36" color="var(--sui-color-text-secondary)" />
+    </view>
+    <slot />
+  </view>
+</sui-overlay>

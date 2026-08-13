@@ -1,0 +1,29 @@
+<view class="sui-input custom-class {{border ? 'sui-input--border' : ''}}" style="{{customStyle}}">
+  <view wx:if="{{label}}" class="sui-input__label">{{label}}</view>
+  <view wx:if="{{icon}}" class="sui-input__icon">
+    <sui-icon name="{{icon}}" size="32" color="var(--sui-color-text-secondary)" />
+  </view>
+  <input
+    class="sui-input__inner input-class"
+    value="{{value}}"
+    type="{{type}}"
+    password="{{password}}"
+    placeholder="{{placeholder}}"
+    placeholder-style="{{placeholderStyle}}"
+    placeholder-class="{{placeholderClass}}"
+    disabled="{{disabled}}"
+    readonly="{{readonly}}"
+    maxlength="{{maxlength}}"
+    focus="{{focus}}"
+    confirm-type="{{confirmType}}"
+    bindinput="onInput"
+    bindchange="onChange"
+    bindfocus="onFocus"
+    bindblur="onBlur"
+    bindconfirm="onConfirm"
+  />
+  <view wx:if="{{clearable && value && !disabled}}" class="sui-input__clear" catchtap="onClear">
+    <sui-icon name="close-circle" size="30" color="var(--sui-color-text-placeholder)" />
+  </view>
+  <slot name="right-icon" />
+</view>

@@ -1,0 +1,21 @@
+<view
+  class="sui-radio custom-class {{disabled ? 'sui-radio--disabled' : ''}}"
+  style="{{customStyle}}"
+  bindtap="onTap"
+>
+  <view
+    wx:if="{{label && labelPosition === 'left'}}"
+    class="sui-radio__label label-class sui-radio__label--left"
+  >{{label}}</view>
+  <view
+    class="sui-radio__icon {{checked ? 'sui-radio__icon--checked' : ''}}"
+    style="width:{{iconSize}}rpx;height:{{iconSize}}rpx;{{checked && color ? 'border-color:' + color + ';' : ''}}"
+  >
+    <view wx:if="{{checked}}" class="sui-radio__dot" style="{{color ? 'background:' + color : ''}}" />
+  </view>
+  <view
+    wx:if="{{label && labelPosition === 'right'}}"
+    class="sui-radio__label label-class"
+  >{{label}}</view>
+  <slot />
+</view>

@@ -1,0 +1,16 @@
+<view class="sui-grid custom-class" style="{{customStyle}}">
+  <view
+    wx:for="{{list}}"
+    wx:key="index"
+    class="sui-grid__item {{border ? 'sui-grid__item--border' : ''}}"
+    style="{{gridStyle}}"
+    data-index="{{index}}"
+    hover-class="sui-grid__item--hover"
+    bindtap="onClick"
+  >
+    <view class="sui-grid__icon">
+      <sui-icon name="{{item.icon}}" size="{{iconSize}}" color="{{iconColor || 'var(--sui-color-primary)'}}" />
+    </view>
+    <text wx:if="{{showText && item.text}}" class="sui-grid__text" style="{{textColor ? 'color:' + textColor : ''}}">{{item.text}}</text>
+  </view>
+</view>

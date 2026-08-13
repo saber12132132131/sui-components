@@ -1,0 +1,21 @@
+.sui-icon {
+  display: inline-block;
+  vertical-align: middle;
+}
+.sui-icon--spin {
+  animation: sui-icon-spin 1s linear infinite;
+}
+.sui-icon__fallback {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20rpx;
+  color: var(--sui-color-text-placeholder, #c8c9cc);
+  border: 1rpx dashed var(--sui-color-border, #ebedf0);
+  border-radius: var(--sui-radius-sm, 4rpx);
+  box-sizing: border-box;
+}
+@keyframes sui-icon-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}

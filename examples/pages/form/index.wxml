@@ -1,0 +1,60 @@
+<view class="demo-section">
+  <text class="demo-section__title">输入框 input</text>
+  <sui-input label="姓名" placeholder="请输入姓名" clearable value="{{inputValue}}" bind:input="onInput" />
+  <sui-input icon="search" placeholder="带图标输入框" border />
+  <sui-input label="密码" password placeholder="请输入密码" />
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">文本域 textarea</text>
+  <sui-textarea value="{{textareaValue}}" placeholder="请输入内容" show-count maxlength="100" tips="最多 100 字" bind:input="onTextarea" />
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">开关 switch</text>
+  <view class="demo-row">
+    <sui-switch checked="{{checked}}" bind:change="onSwitch" />
+    <sui-switch checked color="#07c160" />
+    <sui-switch disabled />
+  </view>
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">步进器 stepper</text>
+  <sui-stepper value="{{stepperValue}}" min="0" max="10" bind:change="onStepper" />
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">单选 radio</text>
+  <view class="demo-row">
+    <sui-radio label="选项 A" value="a" checked="{{radioValue === 'a'}}" bind:change="onRadio" />
+    <sui-radio label="选项 B" value="b" checked="{{radioValue === 'b'}}" bind:change="onRadio" />
+    <sui-radio label="禁用" value="c" disabled />
+  </view>
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">多选 checkbox</text>
+  <view class="demo-row">
+    <sui-checkbox label="同意协议" checked="{{checkboxValue}}" bind:change="onCheckbox" />
+    <sui-checkbox label="已禁用" disabled />
+    <sui-checkbox shape="square" label="方形" />
+  </view>
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">滑块 slider（{{sliderValue}}）</text>
+  <sui-slider value="{{sliderValue}}" min="0" max="100" show-stops bind:change="onSlider" />
+  <sui-slider value="60" disabled />
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">评分 rate（{{rateValue}}）</text>
+  <sui-rate value="{{rateValue}}" count="5" show-text bind:change="onRate" />
+  <sui-rate value="3.5" allow-half readonly />
+</view>
+
+<view class="demo-section">
+  <text class="demo-section__title">搜索 search</text>
+  <sui-search placeholder="搜索商品" show-action action-text="搜索" bind:search="onSearch" />
+</view>

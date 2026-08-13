@@ -1,0 +1,29 @@
+@import "lib/sui-components/styles/tokens.wxss";
+
+page {
+  background: var(--sui-color-bg, #f7f8fa);
+  font-family: var(--sui-font-family, -apple-system, sans-serif);
+  color: var(--sui-color-text, #323233);
+}
+
+.demo-section {
+  margin: 24rpx;
+  padding: 24rpx;
+  background: #ffffff;
+  border-radius: 16rpx;
+}
+
+.demo-section__title {
+  display: block;
+  margin-bottom: 24rpx;
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #323233;
+}
+
+.demo-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16rpx;
+}

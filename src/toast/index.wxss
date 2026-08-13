@@ -1,0 +1,46 @@
+.sui-toast {
+  position: fixed;
+  left: 50%;
+  z-index: var(--sui-z-index-toast, 2000);
+  transform: translateX(-50%);
+  display: flex;
+  justify-content: center;
+}
+.sui-toast--top {
+  top: 15%;
+}
+.sui-toast--middle {
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.sui-toast--bottom {
+  bottom: 15%;
+}
+.sui-toast__mask {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: transparent;
+}
+.sui-toast__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 480rpx;
+  padding: var(--sui-space-md, 24rpx) var(--sui-space-lg, 32rpx);
+  border-radius: var(--sui-radius-lg, 16rpx);
+  background: rgba(0, 0, 0, 0.75);
+  color: #ffffff;
+}
+.sui-toast__icon {
+  margin-bottom: var(--sui-space-xs, 8rpx);
+  display: inline-flex;
+}
+.sui-toast__message {
+  font-size: var(--sui-font-size-sm, 24rpx);
+  line-height: 1.5;
+  text-align: center;
+  word-break: break-all;
+}

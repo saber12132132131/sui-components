@@ -1,0 +1,17 @@
+<view class="sui-collapse-item custom-class {{disabled ? 'sui-collapse-item--disabled' : ''}}" style="{{customStyle}}">
+  <view class="sui-collapse-item__header title-class" hover-class="{{disabled ? 'none' : 'sui-collapse-item__header--hover'}}" bindtap="onToggle">
+    <view wx:if="{{icon}}" class="sui-collapse-item__icon">
+      <sui-icon name="{{icon}}" size="32" color="var(--sui-color-text-secondary)" />
+    </view>
+    <view class="sui-collapse-item__title">{{title}}</view>
+    <slot name="title" />
+    <view wx:if="{{arrow}}" class="sui-collapse-item__arrow {{expanded ? 'sui-collapse-item__arrow--expanded' : ''}}">
+      <sui-icon name="arrow-down" size="28" color="var(--sui-color-text-placeholder)" />
+    </view>
+  </view>
+  <view class="sui-collapse-item__body {{expanded ? 'sui-collapse-item__body--expanded' : ''}}">
+    <view class="sui-collapse-item__content">
+      <slot />
+    </view>
+  </view>
+</view>
