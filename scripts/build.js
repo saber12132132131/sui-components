@@ -51,7 +51,7 @@ const components = fs
 
 const indexJs = `/**
  * sui-components 组件清单（自动生成，勿手改）
- * 用法: 在 app.json 中 "usingComponents" 引入, 如 "sui-button": "sui-components/button/index"
+ * 用法: 在 app.json 中 "usingComponents" 引入, 如 "sui-button": "sui-ui-weapp/button/index"
  */
 module.exports = ${JSON.stringify(components, null, 2)};
 `;

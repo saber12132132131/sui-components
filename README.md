@@ -1,4 +1,4 @@
-# sui-components
+# sui-ui-weapp
 
 原生微信小程序组件库：TypeScript + WXSS，CSS 变量主题化，41 个组件，附带 demo 小程序与 miniprogram-simulate 单元测试。
 
@@ -26,7 +26,7 @@
 ### 1. 安装
 
 ```bash
-npm install sui-components
+npm install sui-ui-weapp
 ```
 
 ### 2. 构建 npm
@@ -39,8 +39,8 @@ npm install sui-components
 // app.json
 {
   "usingComponents": {
-    "sui-button": "sui-components/button/index",
-    "sui-icon": "sui-components/icon/index"
+    "sui-button": "sui-ui-weapp/button/index",
+    "sui-icon": "sui-ui-weapp/icon/index"
   }
 }
 ```
@@ -56,7 +56,7 @@ npm install sui-components
 
 ```css
 /* app.wxss */
-@import "sui-components/styles/tokens.wxss";
+@import "sui-ui-weapp/styles/tokens.wxss";
 ```
 
 ## 主题定制
@@ -96,7 +96,7 @@ npm run build
 ### 目录结构
 
 ```
-sui-components/
+sui-ui-weapp/
 ├── src/            # 组件源码（TS + WXML/WXSS/JSON 四件套）
 │   ├── styles/     # design tokens（CSS 变量）
 │   ├── button/     # 每个组件一个目录

@@ -1,5 +1,5 @@
 {
-  "name": "sui-components",
+  "name": "sui-ui-weapp",
   "version": "0.1.0",
   "description": "sui-components - 原生微信小程序组件库（TS + WXSS，CSS 变量主题化）",
   "main": "dist/index.js",
